@@ -6,7 +6,7 @@
 | :--- | :--- |
 | **Full Name** | Gowtham |
 | **Intern ID** | DETTROIN-INT-Gowtham |
-| **Email Address** | info@dettroin.com |
+| **Email Address** | kummarigowthamkumar@gmail.com |
 | **GitHub Username** | gowthamku |
 | **GitHub Repository Link** | [https://github.com/gowthamku/DETTROIN-INT-Gowtham-Website.git](https://github.com/gowthamku/DETTROIN-INT-Gowtham-Website.git) |
 | **Selected Website** | Vasant Valley School, New Delhi ([www.vasantvalley.org](https://www.vasantvalley.org/)) |
